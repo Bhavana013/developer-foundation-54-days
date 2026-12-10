@@ -1,0 +1,32 @@
+DAY 2 - COMMAND LINE FLUENCY
+
+1. Directory Navigation
+- Used pwd to check the current location.
+- Used ls to list files and folders.
+- Used cd to move between folders.
+- Used mkdir to create folders.
+
+2. File Operations
+- Created a new file using New-Item.
+- Read file contents using Get-Content.
+- Searched text using Select-String.
+
+3. Pipes
+- Learned how to use the pipe symbol (|).
+- Used pipes to pass output from one command to another.
+
+4. Shell Scripting
+- Created a PowerShell script named backup.ps1.
+- Automated the process of creating backups.
+- Used Copy-Item to copy files and folders.
+
+5. Python Practice
+- Practised the closest-pair problem.
+- Learned how to find two numbers with the smallest difference.
+
+WHAT I LEARNED:
+I learned how to navigate folders, create and search files,
+use pipes, and automate tasks using PowerShell.
+
+
+

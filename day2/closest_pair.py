@@ -1,17 +1,6 @@
-def closest_pair(nums):
+def closest_values(nums):
     nums.sort()
-    min_diff = float("inf")
-    pair = ()
+    return nums[0], nums[1]
 
-    for i in range(len(nums) - 1):
-        diff = nums[i + 1] - nums[i]
-
-        if diff < min_diff:
-            min_diff = diff
-            pair = (nums[i], nums[i + 1])
-
-    return pair
-
-
-nums = [2, 8, 3, 10, 4]
-print(closest_pair(nums))
+nums = [10, 3, 8, 20, 9, 15]
+print(closest_values(nums))
