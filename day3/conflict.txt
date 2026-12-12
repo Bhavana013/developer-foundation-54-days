@@ -1,2 +1,2 @@
 Merge conflict practice
-Both branches will edit this sentence.
+The feature branch adds its own helpful line.
