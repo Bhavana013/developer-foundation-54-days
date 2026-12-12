@@ -12,13 +12,11 @@ I practised navigating through folders using PowerShell.
 
 ### Commands Used
 
-| Command | Explanation |
-|---|---|
-| `pwd` | Displays the current working directory. |
-| `ls` | Lists files and folders. |
-| `cd day2` | Moves into the Day 2 folder. |
-| `cd ..` | Moves back to the parent folder. |
-| `tree /F` | Displays the folder structure with files. |
+pwd - Displays the current working directory. 
+ls - Lists files and folders. 
+cd day2 - Moves into the Day 2 folder. 
+cd .. - Moves back to the parent folder.
+tree /F - Displays the folder structure with files. 
 
 ---
 
@@ -26,12 +24,10 @@ I practised navigating through folders using PowerShell.
 
 I learned how to create, write, read, and search files.
 
-| Command | Explanation |
-|---|---|
-| `New-Item notes.txt -ItemType File` | Creates a new text file. |
-| `Set-Content notes.txt "Hello"` | Writes content into a file. |
-| `Get-Content notes.txt` | Reads the contents of a file. |
-| `Select-String -Path notes.txt -Pattern "Hello"` | Searches for a particular word in a file. |
+New-Item notes.txt -ItemType File - Creates a new text file. 
+Set-Content notes.txt "Hello"` - Writes content into a file. 
+Get-Content notes.txt` - Reads the contents of a file. 
+Select-String -Path notes.txt -Pattern "Hello" - Searches for a particular word in a file. 
 
 ---
 
@@ -42,23 +38,23 @@ A pipe (`|`) passes the output of one command as input to another command.
 ### Example 1
 
 ```powershell
-ls | Select-Object Name
+ls - Select-Object Name
 ```
 
 **Explanation:**
-- `ls` lists files and folders.
-- `|` passes the output.
-- `Select-Object Name` displays only the names.
+- ls - lists files and folders.
+- | - passes the output.
+- Select-Object Name - displays only the names.
 
 ### Example 2
 
 ```powershell
-Get-Content notes.txt | Select-String "Day"
+Get-Content notes.txt - Select-String "Day"
 ```
 
 **Explanation:**
-- `Get-Content` reads the file.
-- `Select-String` searches for the word "Day".
+- Get-Content - reads the file.
+- Select-String - searches for the word "Day".
 - The matching line is displayed.
 
 ### Grep
@@ -108,18 +104,16 @@ Write-Host "Backup created successfully!"
 
 ### Line-by-Line Explanation
 
-| Code | Explanation |
-|---|---|
-| `$source = $PSScriptRoot` | Gets the location of the script's folder. |
-| `$backup = Join-Path ...` | Creates the backup folder path in the main project directory. |
-| `New-Item` | Creates the backup directory if it does not already exist. |
-| `-Force` | Allows the directory to exist without causing an error. |
-| `Out-Null` | Hides unnecessary command output. |
-| `Get-Date` | Gets the current date and time. |
-| `$backupName` | Stores the backup folder name. |
-| `Copy-Item` | Copies the Day 2 folder into the backup location. |
-| `-Recurse` | Copies all files and subfolders. |
-| `Write-Host` | Displays the success message. |
+'$source = $PSScriptRoot' - Gets the location of the script's folder. 
+'$backup = Join-Path ...' - Creates the backup folder path in the main project directory. 
+'New-Item' - Creates the backup directory if it does not already exist. 
+'-Force' - Allows the directory to exist without causing an error. 
+'Out-Null - Hides unnecessary command output. 
+'Get-Date` - Gets the current date and time. 
+'$backupName` - Stores the backup folder name. 
+'Copy-Item` - Copies the Day 2 folder into the backup location. 
+'Recurse` - Copies all files and subfolders. 
+`Write-Host` - Displays the success message. 
 
 ### How to Run the Script
 
@@ -180,23 +174,21 @@ The smallest difference is between 8 and 9.
 
 ## 6. Commands Summary
 
-| Command | Purpose |
-|---|---|
-| `pwd` | Check current directory |
-| `ls` | List files and folders |
-| `cd` | Change directory |
-| `cd ..` | Move to parent directory |
-| `tree /F` | Display folder structure |
-| `New-Item` | Create files or folders |
-| `Set-Content` | Write content into a file |
-| `Get-Content` | Read file contents |
-| `Select-String` | Search for text |
-| `Select-Object` | Select specific properties |
-| `Join-Path` | Combine folder and file paths |
-| `Get-Date` | Get current date and time |
-| `Copy-Item` | Copy files and folders |
-| `Write-Host` | Display messages |
-| `mkdir` | Create a directory |
+`pwd`- Check current directory 
+`ls`- List files and folders 
+`cd`- Change directory 
+`cd ..`- Move to parent directory 
+`tree /F`- Display folder structure 
+`New-Item`- Create files or folders 
+`Set-Content`- Write content into a file 
+`Get-Content`- Read file contents 
+`Select-String`- Search for text 
+`Select-Object`- Select specific properties 
+`Join-Path`- Combine folder and file paths 
+`Get-Date`- Get current date and time 
+`Copy-Item`- Copy files and folders 
+`Write-Host`- Display messages 
+`mkdir`- Create a directory 
 
 ---
 
