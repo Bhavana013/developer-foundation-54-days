@@ -1,2 +1,2 @@
 Merge conflict practice
-Both branches will edit this sentence.
+The side branch adds a helpful line.
