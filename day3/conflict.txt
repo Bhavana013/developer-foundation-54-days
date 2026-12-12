@@ -1,2 +1,2 @@
 Merge conflict practice
-The feature branch adds its own helpful line.
+Both branches had different ideas, so I combined them into one line.
