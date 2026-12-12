@@ -1,0 +1,31 @@
+1.function.py 
+      output : 
+            Hello, Bhavana!
+            Sum: 30
+    
+2.list.py
+      output:
+       Fruit list: ['apple', 'banana', 'orange']
+       After adding mango: ['apple', 'banana', 'orange', 'mango']
+       First fruit: apple
+    
+3.loop.py 
+      output:
+For loop:
+1
+2
+3
+4
+5
+While loop:
+1
+2
+3
+4
+5
+
+4.dict.py
+     output:
+Student name: Aarav
+Student course: Python
+Updated student: {'name': 'Aarav', 'age': 21, 'course': 'Python'}
